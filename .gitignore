@@ -4,3 +4,7 @@ dist/
 
 # Logs
 
+logs/
+
+.env
+
