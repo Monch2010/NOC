@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "tsnd --respawn src/app.ts",
+    "dev": "tsnd --respawn --clear src/app.ts",
     "build": "rimraf ./dist && tsc",
     "start": "npm run build && node dist/app.js"
   },
@@ -14,14 +14,17 @@
   "devDependencies": {
     "@types/node": "^25.7.0",
     "@types/nodemailer": "^8.0.0",
+    "prisma": "^6.19.3",
     "rimraf": "^5.0.10",
     "ts-node-dev": "^2.0.0",
     "typescript": "^6.0.3"
   },
   "dependencies": {
+    "@prisma/client": "^6.19.3",
     "cron": "^4.4.0",
     "dotenv": "^17.4.2",
     "env-var": "^7.5.0",
+    "mongoose": "^8.24.0",
     "nodemailer": "^8.0.7"
   }
 }

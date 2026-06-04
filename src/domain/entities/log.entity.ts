@@ -32,7 +32,10 @@ export class LogEntity {
     }
 
     //"{ "level": "high", "message": "Hola mundo", "createdAt": "12364TZ254521" }"
-    static fromJson = (json: string): LogEntity => {
+    static fromJson = (json: string = '{}'): LogEntity => {
+        const textRebut = json;
+        console.log(json);
+        json = ( json === '' ) ? '{}': json;
         const { message, level, createdAt, origin } = JSON.parse(json);
         const log= new LogEntity({ 
             message: message, 
@@ -43,6 +46,12 @@ export class LogEntity {
         return log;
     }
 
-
-}
+    static fromObject = ( object: { [key:string]:any} ): LogEntity => {
+        const { message, level, createdAt, origin } = object;
+        //aqui es poden fer validacions
+        const log = new LogEntity ({
+            message, level, createdAt, origin
+        });
+        return log;
+    }};
 
