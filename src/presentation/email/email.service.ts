@@ -3,7 +3,7 @@ import nodemailer from 'nodemailer';
 import { envs } from '../../config/plugins/envs.plugin';
 import { LogEntity, LogSeverityLevel } from '../../domain/entities/log.entity';
 
-interface SendMailOptions {
+export interface SendMailOptions {
     to: string | string[],
     subject: string,
     htmlBody: string,
@@ -11,7 +11,7 @@ interface SendMailOptions {
     
 }
 
-interface Attachement {
+export interface Attachement {
     filename: string,
     path: string,
 }

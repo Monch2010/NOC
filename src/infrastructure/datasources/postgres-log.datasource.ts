@@ -30,7 +30,7 @@ export class PostgresLogDatasource implements LogDatasource {
             }
 
         });
-        // console.log('Postgres saved');
+        console.log('Postgres saved');
     }
     async getLogs(severityLevel: LogSeverityLevel): Promise<LogEntity[]> {
         const level = severityEnum[severityLevel];

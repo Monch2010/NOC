@@ -18,4 +18,7 @@ PROD= false
    ```
    docker compose up -d
    ```
+6. Regenerar arxivos prisma ``` npx prisma generate```
+7.                           ```npx prisma migrate dev```
 5. Ejecutar ```npm run dev```
+
